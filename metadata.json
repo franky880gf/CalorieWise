@@ -1,0 +1,7 @@
+{
+  "name": "CalorieWise",
+  "description": "An intelligent calorie and macro tracker powered by Gemini AI. Log meals via text or photo, track water, and visualize your health goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
